@@ -1,0 +1,1 @@
+A simple torch implementation of the ResNet paper
